@@ -1,5 +1,5 @@
 Hello Git
 This is my feature branch
-
-
-change from master
+New change number 2
+Change from master
+Change from feature
